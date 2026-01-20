@@ -1,0 +1,174 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Madrasa — Home</title>
+
+  <!-- Google Fonts -->
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&family=Noto+Sans+Arabic:wght@400;700&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <!-- Header / Navigation -->
+  <header class="site-header">
+    <div class="container header-inner">
+      <div class="brand">
+        <!-- Replace logo.png with your real logo -->
+        <img src="assets/logo-placeholder.png" alt="Madrasa Logo" class="logo" />
+        <div class="brand-text">
+          <h1>Madrasa</h1>
+          <p class="tag">Knowledge • Faith • Character</p>
+          <p class="founder-small">Founder: Mufti Imamuddin Jamia</p>
+        </div>
+      </div>
+
+      <nav class="main-nav">
+        <button class="nav-toggle" id="navToggle" aria-label="Toggle navigation">☰</button>
+        <ul class="nav-list" id="navList">
+          <li><a href="#home">Home</a></li>
+          <li><a href="#about">About</a></li>
+          <li><a href="#programs">Programs</a></li>
+          <li><a href="#events">News & Events</a></li>
+          <li><a href="#gallery">Gallery</a></li>
+          <li><a href="#admissions">Admissions</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <!-- Hero -->
+  <section id="home" class="hero">
+    <div class="hero-overlay"></div>
+    <div class="container hero-content">
+      <h2>Welcome to Our Madrasa</h2>
+      <p class="lead">A warm learning environment rooted in faith and academic excellence.</p>
+      <div class="hero-cta">
+        <a href="#admissions" class="btn primary">Apply Now</a>
+        <a href="#about" class="btn outline">Learn More</a>
+      </div>
+    </div>
+  </section>
+
+  <main>
+    <!-- About -->
+    <section id="about" class="container about">
+      <div class="about-grid">
+        <div class="about-image">
+          <img src="assets/about-placeholder.jpg" alt="Madrasa building" />
+        </div>
+        <div class="about-text">
+          <h3>About Our Madrasa</h3>
+          <p>We provide a balanced education that nurtures both religious knowledge and modern learning. Our curriculum includes Qur'anic studies, Arabic, general subjects, and extracurricular activities designed to develop students intellectually and morally.</p>
+          <p><strong>Founder:</strong> Mufti Imamuddin Jamia</p>
+          <ul class="features">
+            <li>Qualified & caring teachers</li>
+            <li>Structured curriculum for all ages</li>
+            <li>Safe campus with modern facilities</li>
+          </ul>
+          <a class="btn" href="#programs">View Programs</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Programs -->
+    <section id="programs" class="programs container">
+      <h3>Programs</h3>
+      <div class="cards">
+        <article class="card">
+          <img src="assets/program1.jpg" alt="Primary classes" />
+          <h4>Primary</h4>
+          <p>Foundational Qur'an and general studies for young learners.</p>
+        </article>
+        <article class="card">
+          <img src="assets/program2.jpg" alt="Secondary classes" />
+          <h4>Secondary</h4>
+          <p>Advanced religious studies combined with science and maths.</p>
+        </article>
+        <article class="card">
+          <img src="assets/program3.jpg" alt="Hifz program" />
+          <h4>Hifz</h4>
+          <p>Memorization program with structured revision and Tajweed.</p>
+        </article>
+      </div>
+    </section>
+
+    <!-- Events / News -->
+    <section id="events" class="events container">
+      <h3>News & Events</h3>
+      <div class="event-list">
+        <article class="event">
+          <h4>Ramadan Iftar Program</h4>
+          <time datetime="2026-04-10">Apr 10, 2026</time>
+          <p>Community iftar followed by an evening lecture for students and families.</p>
+        </article>
+        <article class="event">
+          <h4>Graduation Ceremony</h4>
+          <time datetime="2026-05-25">May 25, 2026</time>
+          <p>Celebrating the accomplishments of our graduating class.</p>
+        </article>
+      </div>
+    </section>
+
+    <!-- Gallery -->
+    <section id="gallery" class="gallery container">
+      <h3>Gallery</h3>
+      <div class="gallery-grid">
+        <img src="assets/gallery1.jpg" alt="Gallery photo 1" class="gallery-item" />
+        <img src="assets/gallery2.jpg" alt="Gallery photo 2" class="gallery-item" />
+        <img src="assets/gallery3.jpg" alt="Gallery photo 3" class="gallery-item" />
+        <img src="assets/gallery4.jpg" alt="Gallery photo 4" class="gallery-item" />
+      </div>
+    </section>
+
+    <!-- Admissions -->
+    <section id="admissions" class="admissions container">
+      <h3>Admissions</h3>
+      <p>Apply for the next academic year. Fill the form or visit our office for guidance.</p>
+      <a class="btn primary" href="#contact">Contact Admissions</a>
+    </section>
+
+    <!-- Contact -->
+    <section id="contact" class="contact container">
+      <h3>Contact Us</h3>
+      <div class="contact-grid">
+        <form id="contactForm" class="contact-form">
+          <label>
+            Name
+            <input type="text" name="name" required />
+          </label>
+          <label>
+            Email
+            <input type="email" name="email" required />
+          </label>
+          <label>
+            Message
+            <textarea name="message" rows="5" required></textarea>
+          </label>
+          <button type="submit" class="btn primary">Send Message</button>
+        </form>
+        <div class="contact-info">
+          <h4>Contact Information</h4>
+          <p><strong>Address:</strong> 123 Madrasa Street, City</p>
+          <p><strong>Phone:</strong> +1 555 123 4567</p>
+          <p><strong>Email:</strong> info@example.com</p>
+          <div class="map-placeholder">Map placeholder</div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p>&copy; <span id="year"></span> Madrasa. All rights reserved. Founded by Mufti Imamuddin Jamia.</p>
+      <div class="socials">
+        <a href="#">Facebook</a> · <a href="#">Instagram</a> · <a href="#">YouTube</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
